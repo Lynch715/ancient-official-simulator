@@ -15,7 +15,7 @@ for (const a of Object.values(manifest.assets))
   }
 fs.rmSync("dist", { recursive: true, force: true });
 fs.mkdirSync("dist", { recursive: true });
-for (const file of ["index.html", "manifest.webmanifest"])
+for (const file of ["index.html", "manifest.webmanifest", "dadadagame-notice.js"])
   fs.copyFileSync(file, `dist/${file}`);
 for (const dir of ["src", "assets"])
   fs.cpSync(dir, `dist/${dir}`, { recursive: true });
